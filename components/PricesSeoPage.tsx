@@ -6,7 +6,7 @@ import { ContactButtons, PrimaryButton } from "@/components/Buttons";
 import { ContactForm } from "@/components/ContactForm";
 import { FAQSection } from "@/components/FAQSection";
 import { SeoJsonLd } from "@/components/SeoJsonLd";
-import { absoluteUrl, contacts, siteUrl, type Faq } from "@/lib/site";
+import { absoluteUrl, contacts, houseCleaningPrices, siteUrl, winterWindowCleaning, type Faq } from "@/lib/site";
 
 const advantages = ["працюємо зі своєю хімією", "приїжджаємо зі своїм інвентарем", "маємо професійну техніку", "працюємо по Черкасах і області", "робимо фото до/після", "контролюємо якість"];
 
@@ -31,6 +31,7 @@ const apartmentMaintenanceUrl = absoluteUrl("/pidtrymuyuche-prybyrannya-kvartyr-
 const generalCleaningUrl = absoluteUrl("/generalne-prybyrannya-cherkasy");
 const apartmentGeneralUrl = absoluteUrl("/generalne-prybyrannya-kvartyry-cherkasy");
 const apartmentRenovationUrl = absoluteUrl("/prybyrannya-pislya-remontu-cherkasy");
+const houseCleaningUrl = absoluteUrl("/prybyrannya-budynkiv-cherkasy");
 const furnitureCleaningUrl = absoluteUrl("/himchystka-mebliv-cherkasy");
 const sofaCleaningUrl = absoluteUrl("/himchystka-dyvana-cherkasy");
 const windowCleaningUrl = absoluteUrl("/myttya-vikon-cherkasy");
@@ -103,9 +104,9 @@ const priceGroups: PriceGroup[] = [
   {
     title: "Прибирання будинків",
     rows: [
-      ["Підтримуюче прибирання будинку", "від 3000 грн", serviceThumbs.houseMaintenance],
-      ["Генеральне прибирання будинку", "від 5000 грн", serviceThumbs.houseGeneral],
-      ["Прибирання після ремонту", "від 6000 грн", serviceThumbs.houseRenovation],
+      ["Підтримуюче прибирання будинку", houseCleaningPrices.maintenance, serviceThumbs.houseMaintenance, houseCleaningUrl],
+      ["Генеральне прибирання будинку", houseCleaningPrices.general, serviceThumbs.houseGeneral, houseCleaningUrl],
+      ["Прибирання будинку після ремонту", houseCleaningPrices.afterRenovation, serviceThumbs.houseRenovation, houseCleaningUrl],
       ["Миття вікон у будинку", "від 200 грн/м²", serviceThumbs.window],
       ["Виїзд за місто", "25 грн/км", serviceThumbs.travel]
     ]
@@ -228,7 +229,7 @@ const meterPriceGroups: PriceGroup[] = [
     title: "Миття вікон — грн/м²",
     rows: [
       ["Сезонне миття скла, рам і підвіконь", "від 200 грн/м²", serviceThumbs.window],
-      ["Зимове миття вікон при температурі нижче +10 °C", "від 250 грн/м²", serviceThumbs.window],
+      [winterWindowCleaning.title, winterWindowCleaning.price, serviceThumbs.window],
       ["Доплата за висоту починаючи з 7-го поверху", "+30 грн/м²", serviceThumbs.window],
       ["Післяремонтне миття вікон", "від 200 грн/м²", serviceThumbs.window],
       ["Зняття застарілої монтажної плівки", "від 300 грн/м²", extraThumbs.difficultStains],

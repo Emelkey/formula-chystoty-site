@@ -8,7 +8,7 @@ export const contacts = {
   phoneE164: "+380978095800",
   phoneHref: "tel:+380978095800",
   viber: "viber://chat/?number=%2B380978095800",
-  telegram: "https://t.me/formula_chystoty/",
+  telegram: "https://t.me/formula_chystoty",
   instagram: "https://www.instagram.com/formula__chistoty/",
   facebook: "https://www.facebook.com/formulaChisttoty",
   email: "formula-chistoty@ukr.net",
@@ -21,5 +21,6 @@ export const contacts = {
   openingHoursSchema: "Mo-Su 09:00-21:00",
   mapUrl: "https://maps.app.goo.gl/z12jY8uJuUHYkakKA",
   googleMapUrl: "https://maps.app.goo.gl/z12jY8uJuUHYkakKA",
+  googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJDfEXXS5N0UARyUsjZIF1SyA",
   viberNumber: "+380978095800"
 };

@@ -18,7 +18,7 @@ export function GoogleMapsTrust({ compact = false }: { compact?: boolean }) {
               <a className="button-spring inline-flex min-h-11 items-center justify-center rounded-md bg-brand-green px-4 py-3 text-sm font-semibold text-white shadow-soft transition hover:bg-brand-hover focus-visible:focus-ring" href={contacts.googleMapUrl} target="_blank" rel="noopener noreferrer">
                 Відкрити на Google Maps
               </a>
-              <a className={compact ? "button-spring inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-white/20 px-4 py-3 text-sm font-semibold text-white transition hover:border-white" : "button-spring inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-brand-green/25 bg-white px-4 py-3 text-sm font-semibold text-brand-hover shadow-soft transition hover:border-brand-green focus-visible:focus-ring"} href={contacts.googleMapUrl} target="_blank" rel="noopener noreferrer">
+              <a className={compact ? "button-spring inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-white/20 px-4 py-3 text-sm font-semibold text-white transition hover:border-white" : "button-spring inline-flex min-h-11 items-center justify-center gap-2 rounded-md border border-brand-green/25 bg-white px-4 py-3 text-sm font-semibold text-brand-hover shadow-soft transition hover:border-brand-green focus-visible:focus-ring"} href={contacts.googleReviewUrl} target="_blank" rel="noopener noreferrer">
                 <Star size={16} aria-hidden />
                 Залишити відгук
               </a>
