@@ -171,10 +171,10 @@ export function HeroSection({ eyebrow = "Клінінг у Черкасах", ti
       <div className={styles.stage} ref={stageRef}>
         <div className={styles.images} role="img" aria-label="Ілюстрація кімнати після ремонту до та після прибирання">
           <div className={styles.before}>
-            <Image src="/images/hero/room-before-concept.webp" alt="" fill priority sizes="100vw" className={styles.roomImage} />
+            <Image src="/images/hero/room-before-concept.webp" alt="" fill loading="eager" fetchPriority="high" quality={65} sizes="100vw" className={styles.roomImage} />
           </div>
           <div className={styles.after}>
-            <Image src="/images/hero/room-after-concept.webp" alt="" fill priority sizes="100vw" className={styles.roomImage} />
+            <Image src="/images/hero/room-after-concept.webp" alt="" fill loading="eager" quality={65} sizes="100vw" className={styles.roomImage} />
           </div>
         </div>
         <div className={styles.shade} aria-hidden="true" />

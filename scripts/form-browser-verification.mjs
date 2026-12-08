@@ -130,7 +130,7 @@ for (const [engine, browserType] of Object.entries({ chromium, webkit })) {
         await check('photo explanation and contact destinations', async () => {
           await reset(); const note = form.locator('[data-photo-estimate]'); assert.equal(await note.count(), 1);
           assert.match(await note.innerText(), /Фото через цю форму не передаються/);
-          assert.equal(await note.locator('a').nth(0).getAttribute('href'), 'https://t.me/formula_chystoty/');
+          assert.equal(await note.locator('a').nth(0).getAttribute('href'), 'https://t.me/formula_chystoty');
           assert.equal(await note.locator('a').nth(1).getAttribute('href'), 'viber://chat/?number=%2B380978095800');
           await note.screenshot({ path: resolve(output, `${engine}-${viewport.width}-photo.png`) });
           await note.locator('a').evaluateAll(links => links.forEach(link => link.addEventListener('click', event => event.preventDefault())));
