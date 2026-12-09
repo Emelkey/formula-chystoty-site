@@ -600,9 +600,17 @@ function getRelatedArticle(slug: string) {
 
   if (slug.includes("vikon")) {
     return {
-      title: "Миття вікон після ремонту: що важливо знати",
-      description: "Пояснюємо, чим відрізняється післяремонтне миття вікон, коли сліди клею, пилу, плівки чи фарби рахуються окремо.",
-      href: "/blog/myttya-vikon-pislya-remontu"
+      title: "Як порахувати площу вікон для миття",
+      description: "Приклад підрахунку площі стулок і балконних дверей та список фото для попереднього кошторису.",
+      href: "/blog/yak-porakhuvaty-ploshchu-vikon"
+    };
+  }
+
+  if (slug === "generalne-prybyrannya-kvartyry-cherkasy") {
+    return {
+      title: "Як прийняти генеральне прибирання квартири",
+      description: "Чекліст для огляду кухні, санвузла, кімнат і погоджених додаткових робіт.",
+      href: "/blog/yak-pryynyaty-generalne-prybyrannya-kvartyry"
     };
   }
 

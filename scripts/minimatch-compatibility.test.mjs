@@ -7,6 +7,7 @@ import test from 'node:test';
 // Resolve from each actual consumer, not an unrelated top-level minimatch.
 const store = path.resolve('node_modules/.pnpm');
 const entries = readdirSync(store);
+const patchedMinimatchVersion = '11.0.11';
 function consumers(name) {
   const prefix = `${name.replace('/', '+')}@`;
   const matches = entries.filter((entry) => entry.startsWith(prefix));
@@ -20,7 +21,7 @@ function consumers(name) {
 for (const { root, require } of consumers('@oclif/core')) {
   const version = require('./package.json').version;
   test(`oclif ${version} selects scoped CLI plugins with patched minimatch`, async () => {
-    assert.equal(require('minimatch/package.json').version, '11.0.4');
+    assert.equal(require('minimatch/package.json').version, patchedMinimatchVersion);
     const { default: PluginLoader } = require(path.join(root, 'lib/config/plugin-loader.js'));
     const loader = new PluginLoader({ root });
     const selected = [];
@@ -49,7 +50,7 @@ for (const { root, require } of consumers('@oclif/core')) {
 
 test('typescript-estree retains named matching and dot-file project patterns', () => {
   for (const { require } of consumers('@typescript-eslint/typescript-estree')) {
-    assert.equal(require('minimatch/package.json').version, '11.0.4');
+    assert.equal(require('minimatch/package.json').version, patchedMinimatchVersion);
     const { minimatch } = require('minimatch');
     assert.equal(minimatch('.config.ts', '*.ts', { dot: true }), true);
     assert.equal(minimatch('scripts/check.ts', 'scripts/*.ts', { dot: true }), true);

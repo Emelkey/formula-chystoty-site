@@ -9,6 +9,7 @@ type BlogPostSection = {
   heading: string;
   paragraphs?: string[];
   list?: string[];
+  table?: { headers: string[]; rows: string[][] };
   links?: { title: string; href: string }[];
   subSections?: {
     heading: string;
@@ -95,6 +96,25 @@ export function BlogPostLayout({ post }: { post: BlogPost }) {
                     <p className="mt-4 leading-8 text-brand-graphite" key={paragraph}>{renderTextWithLinks(paragraph)}</p>
                   ))}
                   {section.list ? <ArticleList items={section.list} /> : null}
+                  {section.table ? (
+                    <div className="mt-4 overflow-x-auto">
+                      <table className="w-full text-left text-sm leading-6 text-brand-graphite" aria-label={section.heading}>
+                        <thead className="bg-brand-mist">
+                          <tr>
+                            {section.table.headers.map((label) => <th className="px-3 py-2" scope="col" key={label}>{label}</th>)}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {section.table.rows.map(([label, ...cells]) => (
+                            <tr className="border-b border-black/10 align-top" key={label}>
+                              <th className="px-3 py-2 font-semibold" scope="row">{label}</th>
+                              {cells.map((cell, index) => <td className="px-3 py-2" key={section.table?.headers[index + 1]}>{cell}</td>)}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  ) : null}
                   {section.links?.map((link) => (
                     <p className="mt-4 leading-7" key={link.href}>
                       <Link className="font-semibold text-brand-hover underline underline-offset-4" href={link.href}>{link.title}</Link>

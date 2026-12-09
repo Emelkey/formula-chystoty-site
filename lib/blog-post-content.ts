@@ -233,7 +233,7 @@ export const blogPostContentEnhancements: Record<string, BlogEnhancement> = {
     }
   },
   "myttya-vikon-pislya-remontu": {
-    updatedAt: "2026-08-09",
+    updatedAt: "2026-12-09",
     readingTime: "5 хв",
     intro: [
       "Після ремонту на вікнах залишається не тільки пил. На склі, рамах і підвіконнях можуть бути краплі фарби, затирка, клей, монтажна піна та стара захисна плівка.",
@@ -260,7 +260,8 @@ export const blogPostContentEnhancements: Record<string, BlogEnhancement> = {
         paragraphs: [
           "Надішліть фото вікон повністю й крупним планом складних плям. Вкажіть кількість стулок, поверх, доступ із зовнішнього боку та наявність плівки.",
           "Це допоможе відрізнити стандартне післяремонтне миття від висотних або реставраційних робіт і підготувати правильний інвентар."
-        ]
+        ],
+        links: [{ title: "Як порахувати площу вікон для миття", href: "/blog/yak-porakhuvaty-ploshchu-vikon" }]
       }
     ],
     faq: [
