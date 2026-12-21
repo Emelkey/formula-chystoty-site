@@ -6,7 +6,7 @@ import { ContactButtons, PrimaryButton } from "@/components/Buttons";
 import { ContactForm } from "@/components/ContactForm";
 import { FAQSection } from "@/components/FAQSection";
 import { SeoJsonLd } from "@/components/SeoJsonLd";
-import { absoluteUrl, contacts, houseCleaningPrices, siteUrl, winterWindowCleaning, type Faq } from "@/lib/site";
+import { absoluteUrl, contacts, fridgeInteriorCleaningPrice, houseCleaningPrices, singleRoomCleaningFromPrice, siteUrl, winterWindowCleaning, type Faq } from "@/lib/site";
 
 const advantages = ["працюємо зі своєю хімією", "приїжджаємо зі своїм інвентарем", "маємо професійну техніку", "працюємо по Черкасах і області", "робимо фото до/після", "контролюємо якість"];
 
@@ -151,8 +151,8 @@ const priceGroups: PriceGroup[] = [
   {
     title: "Додаткові роботи",
     rows: [
-      ["Миття духовки", "від 500 грн", extraThumbs.oven],
-      ["Миття холодильника", "від 900 грн", extraThumbs.fridge],
+      ["Окреме миття духовки", "від 500 грн", extraThumbs.oven],
+      ["Миття холодильника всередині (окремо)", fridgeInteriorCleaningPrice, extraThumbs.fridge],
       ["Миття кухонних шаф всередині", "від 400 грн/пог. м", extraThumbs.kitchenCabinets],
       ["Миття душової кабіни", "від 800 грн", extraThumbs.shower],
       ["Прибирання балкона", "від 900 грн", extraThumbs.balcony],
@@ -213,7 +213,8 @@ const meterPriceGroups: PriceGroup[] = [
       ["Без миття шаф усередині", "від 100 грн/м²", serviceThumbs.apartmentGeneral, apartmentGeneralUrl],
       ["З миттям шаф усередині", "від 120 грн/м²", extraThumbs.kitchenCabinets, apartmentGeneralUrl],
       ["Після будівництва або складних забруднень", "від 120 грн/м²", serviceThumbs.renovationDust],
-      ["Окремий санвузол або кухня", "від 3000 грн", extraThumbs.shower]
+      ["Генеральне прибирання кухні", singleRoomCleaningFromPrice, serviceThumbs.apartmentGeneral, "/generalne-prybyrannya-kuhni-cherkasy"],
+      ["Генеральне прибирання санвузла", singleRoomCleaningFromPrice, extraThumbs.shower, generalCleaningUrl]
     ]
   },
   {

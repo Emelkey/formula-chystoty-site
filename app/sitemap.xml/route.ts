@@ -15,7 +15,7 @@ type SitemapUrl = {
 const mainRoutes: SitemapUrl[] = [
   { loc: "/", lastmod: "2026-09-10T00:00:00.000Z", changefreq: "weekly", priority: "1.0" },
   { loc: "/poslugy", lastmod: "2026-09-10T00:00:00.000Z", changefreq: "weekly", priority: "0.9" },
-  { loc: "/prices", lastmod: "2026-09-10T00:00:00.000Z", changefreq: "monthly", priority: "0.9" },
+  { loc: "/prices", lastmod: "2026-12-19T00:00:00.000Z", changefreq: "monthly", priority: "0.9" },
   { loc: "/nashi-roboty", changefreq: "monthly", priority: "0.8" },
   { loc: "/vidguky", changefreq: "monthly", priority: "0.7" },
   { loc: "/blog", changefreq: "weekly", priority: "0.7" },
@@ -39,7 +39,7 @@ const servicePriorityOverrides: Record<string, string> = {
 };
 
 const serviceLastmodOverrides: Record<string, string> = {
-  "generalne-prybyrannya-kuhni-cherkasy": "2026-11-18T00:00:00.000Z",
+  "generalne-prybyrannya-kuhni-cherkasy": "2026-12-19T00:00:00.000Z",
   "prybyrannya-kvartyr-cherkasy": "2026-08-09T00:00:00.000Z",
   "generalne-prybyrannya-cherkasy": "2026-08-09T00:00:00.000Z",
   "generalne-prybyrannya-kvartyry-cherkasy": "2026-08-09T00:00:00.000Z",
